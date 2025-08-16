@@ -1,0 +1,114 @@
+body{
+
+   background-color: rgba(160, 110, 53, 0.301);
+
+}
+
+
+
+
+
+
+
+
+
+h1{
+
+text-align: center;
+font-size: 50px;
+font-family: 'Times New Roman', Times, serif;
+margin-top: 100px;
+
+}
+
+img{
+
+margin-top: 50px;
+margin-inline: 70px;
+border: solid orange 5px ;
+border-radius: 900px;
+
+
+}
+
+div{
+
+margin-right: 190px;
+float: right;
+font-size: 35px;
+
+}
+
+.s1{
+
+padding-right: 90px;
+font-weight: bold;
+
+}
+
+.s2{
+
+padding-right: 150px;
+font-weight: bold;
+
+}
+
+.s3{
+
+padding-right: 145px;
+font-weight: bold;
+
+}
+
+.s4{
+
+font-weight: bold;
+padding-right: 90px;
+
+}
+
+.s5{
+
+width: 250px;
+height: 100px;
+text-align: center;
+padding-right:10px;
+font-size: 15px;
+font-weight: bold;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.s6{
+
+width: 250px;
+height: 100px;
+text-align: center;
+padding-right: 20px;
+font-size: 15px;
+font-weight: bold;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.s7{
+
+width: 250px;
+height: 100px;
+text-align: center;
+padding-right: 10px;
+font-size: 15px;
+font-weight: bold;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.s8{
+
+width: 250px;
+height: 100px;
+text-align: center;
+font-size: 15px;
+font-weight: bold;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
